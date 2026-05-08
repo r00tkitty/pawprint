@@ -1,0 +1,7 @@
+# pawprint configuration properties template
+databaseUrl=jdbc:postgresql://localhost:5432/pawprint
+databaseUsername=postgres
+databasePassword=YOUR_DATABASE_PASSWORD_HERE
+accountTableName=accounts
+jwtSecret=change-this-secret-change-this-secret-change-this-secret
+jwtExpirationMinutes=60
